@@ -1,0 +1,497 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    height: 80vh;
+    background-image: url("./images/Moonwalking-The-Plank-The-Lifecycle-Of-A-Background-Dancer-.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+nav{
+    display: flex;
+    gap: 3rem;
+    justify-content: end;
+    padding-right: 100px;
+    padding-top: 20px;
+}
+
+.gt {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.gt > a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 1rem;
+    text-transform: uppercase;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.od {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+}
+
+.od > a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 1rem;
+    text-transform: uppercase;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.bannerTitle {
+    max-width: 400px;
+    margin: 5rem auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    text-transform: capitalize;
+    font-size: 4.5rem;
+}
+
+.maincontainer {
+    background-color: #232323;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10rem;
+}
+
+#content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8rem;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.subscribeWrapper {
+    display: flex;
+    gap: 4rem;
+    align-items: center;
+    justify-content: center;
+}
+
+
+#sp {
+      width: 300px;
+}
+
+.formWrapper{
+   width: 200px;
+   
+}
+
+.stobm {
+    color: #fff;
+    text-transform: capitalize;
+    font-weight: 400;
+    font-size: 2rem;
+    margin-bottom: 12px;
+}
+
+.inputCont {
+    border-bottom: 1px solid #484747;
+    margin-bottom: 1rem;
+}
+
+.inputCont > input {
+    width: 50%;
+    background-color: transparent;
+    border: none;
+    outline: none;
+    padding-block: .4rem;
+}
+
+.inputCont > input::placeholder {
+    text-transform: uppercase;
+    font-size: 8px;
+    color: #484747;
+    letter-spacing: .2rem;
+}
+
+.submitBtn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.submitBtn > button {
+    text-transform: uppercase;
+    font-size: 10px;
+    background-color: transparent;
+    border: none;
+    color: #484747;
+    letter-spacing: 0.1rem;
+}
+
+.infomap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.1rem;
+}
+
+.para {
+    color: #979191;
+    font-size: 13px;
+    width: 250px;
+    line-height: 20px;
+}
+
+.paraa {
+    color: #979191;
+    font-size: 13px;
+    width: 250px;
+    margin-top: 5px;
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    gap: 0.2rem;
+}
+
+.bold {
+    font-weight: bold;
+    color: #979191;
+    font-size: 13px;
+}
+
+.paraaa {
+    color: #979191;
+    font-size: 13px;
+    width: 200px;
+    line-height: 20px;
+    margin-top: 10px;
+}
+
+.param {
+    color: #979191;
+    font-size: 13px;
+    width: 200px;
+    line-height: 20px;
+    margin-top: 10px;
+}
+
+p {
+    color: #979191;
+    font-size: 13px;
+}
+
+b {
+    color: #979191;
+    font-size: 13px;
+}
+
+.mw {
+    width: 250px;
+}
+
+.slogo {
+    margin-top: 10px;
+}
+
+
+.lastcontent {
+    background-image: url("./images/leg.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 600px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#texts {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 60px;
+    width: 1000px;
+    text-align: center;
+}
+
+@media (min-width: 320px) and (max-width: 500px)
+
+{
+     *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    height: 40vh;
+    background-image: url("./images/Moonwalking-The-Plank-The-Lifecycle-Of-A-Background-Dancer-.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    margin-bottom: none;
+}
+
+nav{
+    display: flex;
+    gap: 0rem;
+    justify-content: end;
+    padding-right: 0px;
+    padding-top: 20px;
+}
+
+.gt {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.3rem;
+}
+
+.gt > a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.gt > img {
+   margin-left: 6px;
+}
+
+.od {
+  display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.3rem;
+}
+
+.od > a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.bannerTitle {
+    max-width: 100px;
+    margin: 3rem auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    text-transform: capitalize;
+    font-size: 4rem;
+}
+
+.maincontainer {
+    background-color: #232323;
+    display: block;
+    align-items: none;
+    justify-content: none;
+    gap: 0rem;
+}
+
+#content {
+    display: block;
+    align-items: none;
+    justify-content: none;
+    gap: 0rem;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+.subscribeWrapper {
+    display: block;
+    gap: 0rem;
+    align-items: none;
+    justify-content: none;
+}
+
+
+#sp {
+      width: 300px;
+}
+
+.formWrapper{
+   width: 200px;
+   
+}
+
+.stobm {
+    color: #fff;
+    text-transform: capitalize;
+    font-weight: 400;
+    font-size: 1.5rem;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 400px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+form {
+    width: 400px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+
+.inputCont {
+    border-bottom: 1px solid #484747;
+    margin-bottom: 1rem;
+    width: 400px;
+}
+
+.inputCont > input {
+    background-color: transparent;
+    border: none;
+    outline: none;
+    padding-block: .4rem;
+}
+
+.inputCont > input::placeholder {
+    text-transform: uppercase;
+    font-size: 8px;
+    color: #484747;
+    letter-spacing: .2rem;
+}
+
+.submitBtn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.submitBtn > button {
+    text-transform: uppercase;
+    font-size: 10px;
+    background-color: transparent;
+    border: none;
+    color: #484747;
+    letter-spacing: 0.1rem;
+}
+
+.infomap {
+    display: block;
+    align-items: none;
+    justify-content: none;
+    gap: 0rem;
+}
+
+.para {
+    color: #979191;
+    font-size: 13px;
+    width: 250px;
+    line-height: 20px;
+      justify-content: center;
+    align-items: center;
+    display: flex;
+    width: 400px;
+}
+
+.paraa {
+    color: #979191;
+    font-size: 13px;
+    width: 250px;
+    margin-top: 5px;
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    gap: 0.2rem;
+          justify-content: center;
+    align-items: center;
+    display: flex;
+    width: 400px;
+}
+
+.bold {
+    font-weight: bold;
+    color: #979191;
+    font-size: 13px;
+}
+
+.paraaa {
+    color: #979191;
+    font-size: 13px;
+    width: 200px;
+    line-height: 20px;
+    margin-top: 10px;
+}
+
+.param {
+    color: #979191;
+    font-size: 13px;
+    width: 200px;
+    line-height: 20px;
+    margin-top: 10px;
+}
+
+p {
+    color: #979191;
+    font-size: 13px;
+}
+
+b {
+    color: #979191;
+    font-size: 13px;
+}
+
+.mw {
+    width: 250px;
+}
+
+.slogo {
+    margin-top: 10px;
+          justify-content: center;
+    align-items: center;
+    display: flex;
+    width: 400px;
+}
+
+
+.lastcontent {
+    background-image: url("./images/leg.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#texts {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 15px;
+    width: 300px;
+    text-align: center;
+}
+
+.imageMap {
+    padding-bottom: 10px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+
+}
